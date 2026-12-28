@@ -2,6 +2,7 @@
 
 Revised after a local run: the star rating up front reads instantly as a
 review, and the toast-to-salmon escalation lands the scream last.
+Verified locally: 104 characters, one line.
 """
 
 import os
